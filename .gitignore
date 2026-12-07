@@ -7,3 +7,6 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# LinkedIn post images (not part of the site)
+linkedin/

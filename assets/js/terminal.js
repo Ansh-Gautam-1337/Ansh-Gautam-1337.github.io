@@ -129,7 +129,7 @@
     '/home/ansh/about.txt': F([
       'Ansh Gautam. Penetration tester. Mumbai, India (open to remote).',
       '',
-      'M.Sc. Cybersecurity student, University of Mumbai (CGPA 8.50)',
+      'M.Sc. Cybersecurity, University of Mumbai (CGPA 8.50)',
       'Assistant Professor, Cybersecurity & IT, MVM Education Campus',
       'TryHackMe top 6% globally · 67 rooms · 8,280 points',
       'CAAPT: Certified Android Application Penetration Tester',
@@ -522,7 +522,7 @@
   };
 
   C.neofetch = function () {
-    var art = [' ███    ████ ', '█   █  █     ', '█████  █  ██ ', '█   █  █   █ ', '█   █   ████ ', '', '', '', '', '', '', ''];
+    var art = [' ███    ████ ', '█   █  █     ', '█████  █  ██ ', '█   █  █   █ ', '█   █   ████ ', '', '', '', '', '', '', '', ''];
     var m = Math.floor((Date.now() - loadedAt) / 60000);
     var info = [
       '[[r:ansh]]@[[r:gautam]]',
@@ -533,9 +533,10 @@
       '[[r:Uptime]]: ' + m + ' min',
       '[[r:Shell]]: zsh 5.9',
       '[[r:Role]]: Penetration Tester · VAPT',
+      '[[r:Now]]: Assistant Professor, Cybersecurity & IT',
       '[[r:Cert]]: CAAPT',
       '[[r:THM]]: top 6% · 67 rooms',
-      '[[r:Study]]: M.Sc. Cybersecurity (ongoing)',
+      '[[r:Degree]]: M.Sc. Cybersecurity, University of Mumbai',
       '[[r:Status]]: [[g:open to work]]'
     ];
     if (window.innerWidth < 640) return info; // no room for the logo on a phone
