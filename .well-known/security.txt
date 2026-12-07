@@ -1,0 +1,14 @@
+# security.txt (RFC 9116)
+#
+# You checked /.well-known/. That's the thoroughness I'd bring to your scope.
+#
+# flag: ansh{rfc9116_s4ys_h3ll0}
+#
+# Found a real issue on this site? Tell me. You'll be credited.
+
+Contact: mailto:gautamansh9354@gmail.com
+Contact: https://www.linkedin.com/in/ansh-gautam10110/
+Expires: 2027-12-06T00:00:00.000Z
+Preferred-Languages: en, hi
+Canonical: https://ansh-gautam-1337.github.io/.well-known/security.txt
+Hiring: https://ansh-gautam-1337.github.io/#exfil

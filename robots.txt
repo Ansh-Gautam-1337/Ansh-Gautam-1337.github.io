@@ -1,0 +1,8 @@
+# robots.txt
+# Hello, crawler. Hello, human. Only one of you will respect this file.
+
+User-agent: *
+Allow: /
+Disallow: /internal/
+
+Sitemap: https://ansh-gautam-1337.github.io/sitemap.xml

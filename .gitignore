@@ -1,0 +1,9 @@
+# CTF answers stay private: this repo is public
+CTF-SOLUTIONS.md
+
+# local tooling
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

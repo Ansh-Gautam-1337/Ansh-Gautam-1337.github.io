@@ -1,0 +1,15 @@
+/* PERSON */
+Name: Ansh Gautam
+Role: Penetration Tester · VAPT · Offensive Security
+Location: Mumbai, India (open to remote)
+LinkedIn: linkedin.com/in/ansh-gautam10110
+GitHub: github.com/Ansh-Gautam-1337
+TryHackMe: tryhackme.com/p/AnshGautam
+
+/* SITE */
+Last update: 2026/12/06
+Standards: HTML, CSS, JavaScript
+Frameworks: none
+Third-party requests: none
+Trackers: none
+Cookies: one. It's a challenge, not a tracker.
